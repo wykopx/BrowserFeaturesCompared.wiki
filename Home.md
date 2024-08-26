@@ -8,7 +8,7 @@ Browser Features Comparision
 # Extensions support
 
 
-|  | Brave | Chrome | Edge | Firefox | Maxthon | Opera | Safari | Tor Browser | UC Browser | Vivaldi |
+|  | Brave | Chrome | Edge | Firefox | Maxthon | Opera | Safari | Tor| UC | Vivaldi |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Opening extension in sidebar panel  |  | ✔ | ✔ |  |  |  |  |  |  |   |
 |  |  |  |  |  |  |  |  |  |  |  |
@@ -23,7 +23,7 @@ Browser Features Comparision
 
 # PWA support (Progressive Web Applications)
 
-|  | Brave | Chrome | Edge | Firefox | Maxthon | Opera | Safari | Tor Browser | UC Browser | Vivaldi |
+|  | Brave | Chrome | Edge | Firefox | Maxthon | Opera | Safari | Tor | UC | Vivaldi |
 |---|---|---|---|---|---|---|---|---|---|---|
 |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |
