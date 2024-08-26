@@ -1,8 +1,8 @@
 Browser Features Comparision
 
 
-|  | Brave | Chrome | Edge | Firefox | Maxthon | Opera | Safari | Tor Browser | UC Browser | Vivaldi |
-|---|---|---|---|---|---|---|---|---|---|---|
+| Brave | Chrome | Edge | Firefox | Maxthon | Opera | Safari | Tor Browser | UC Browser | Vivaldi |
+|---|---|---|---|---|---|---|---|---|---|
 
 
 # Extensions support
