@@ -10,7 +10,8 @@ Browser Features Comparision
 
 |  | Brave | Chrome | Edge | Firefox | Maxthon | Opera | Safari | Tor| UC | Vivaldi |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Opening extension in sidebar panel  |  | ✔ | ✔ |  |  |  |  |  |  |   |
+| Opening as pop-up | ✔ | ✔ | ✔ |  |  |  |  |  |  |   |
+| Opening extension in sidebar panel  | ✔ | ✔ | ✔ |  |  | ❌ |  |  |  |   |
 |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |
