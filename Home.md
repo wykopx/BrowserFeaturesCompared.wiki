@@ -5,6 +5,8 @@ Browser Features Comparision
 |---|---|---|---|---|---|---|---|---|---|
 
 
+
+# Extensions support
 # Extensions support
 
 
