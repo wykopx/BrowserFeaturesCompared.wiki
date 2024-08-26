@@ -6,7 +6,12 @@ Browser Features Comparision
 
 
 
-# Extensions support
+# Sidebar
+|  | Brave | Chrome | Edge | Firefox | Maxthon | Opera | Safari | Tor| UC | Vivaldi |
+|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  |  |  |  |  |
+
+
 # Extensions support
 
 
