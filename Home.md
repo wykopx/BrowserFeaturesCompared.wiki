@@ -10,6 +10,7 @@ Browser Features Comparision
 |  | Brave | Chrome | Edge | Firefox | Maxthon | Opera | Safari | Tor| UC | Vivaldi |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Sidebar panel | ✔ | ✔ | ✔ | ✔ |  | ✔ |  |  |  |  |
+| Sidebar opened by default |  |  | ✔ |  |  |  |  |  |  |  |
 | Can be moved to other side |  |  | ❌ |  |  |  |  |  |  |  |
 | Can be auto-hidden |  |  | ✔ |  |  |  |  |  |  |  |
 | Can be detached to desktop | ❌ | ❌ | ✔ | ❌ | ❌ |  |  |  |  | ❌ |
