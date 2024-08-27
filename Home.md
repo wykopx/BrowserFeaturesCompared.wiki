@@ -46,6 +46,8 @@ Browser Features Comparision
 
 # PWA support (Progressive Web Applications)
 
+[Reddit: Opera doesn't support PWA's](https://www.reddit.com/r/operabrowser/comments/evvup6/installing_pwas_in_opera/)
+
 |  | Brave | Chrome | Edge | Firefox | Maxthon | Opera | Safari | Tor | UC | Vivaldi |
 |---|---|---|---|---|---|---|---|---|---|---|
 |  |  |  |  |  |  |  |  |  |  |  |
