@@ -10,7 +10,7 @@ Browser Features Comparision
 |  | Brave | Chrome | Edge | Firefox | Maxthon | Opera | Safari | Tor| UC | Vivaldi |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Sidebar panel | ✔ | ✔ | ✔ | ✔ |  | ✔ |  |  |  |  |
-| Opening extension in sidebar | ✔ | ✔ | ✔ |  |  | ❌ |  |  |  |   |
+| Opening extensions in sidebar | ✔ | ✔ | ✔ |  |  | ❌ |  |  |  |   |
 | Can open PWA app in sidebar |  |  | ✔ |  |  | ❌ |  |  |  |  |
 | Can open any webpage in sidebar |  |  | ✔  |  |  | ❌ |  |  |  |  |
 
@@ -20,8 +20,8 @@ Browser Features Comparision
 
 |  | Brave | Chrome | Edge | Firefox | Maxthon | Opera | Safari | Tor| UC | Vivaldi |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Opening as pop-up | ✔ | ✔ | ✔ |  |  |  |  |  |  |   |
-| Opening extension in sidebar panel  | ✔ | ✔ | ✔ |  |  | ❌ |  |  |  |   |
+| Extension as pop-up | ✔ | ✔ | ✔ |  |  |  |  |  |  |   |
+| Extension opened in sidebar | ✔ | ✔ | ✔ |  |  | ❌ |  |  |  |   |
 |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |
