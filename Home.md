@@ -13,10 +13,7 @@ Browser Features Comparision
 | Opening extensions in sidebar | ✔ | ✔ | ✔ |  |  | ❌ |  |  |  |   |
 | Can open PWA app in sidebar |  |  | ✔ |  |  | ❌ |  |  |  |  |
 | Can open any webpage in sidebar |  |  | ✔  |  |  | ❌ |  |  |  |  |
-
 | Toolbar button for opening sidebar |  |  | ✔ | ✔ |  |  |  |  |  |  |
-
-
 | Default sidebar apps |  |  | ✔  |  |  |  |  |  |  |  |
 | Default sidebar AI app |  |  | ✔  |  |  |  |  |  |  |  |
 
