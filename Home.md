@@ -15,13 +15,13 @@ Browser Features Comparision
 | Can be moved to other side |  |  | ❌ |  |  |  |  |  |  |  |
 | Can be auto-hidden |  |  | ✔ |  |  |  |  |  |  |  |
 | Can be detached to desktop | ❌ | ❌ | ✔ | ❌ | ❌ | ❌ |  |  |  | ❌ |
+| **Opening extensions in sidebar** | ✔ | ✔ | ✔ |  |  | ❌ |  |  |  |   |
+| **Can open PWA app in sidebar** |  |  | ✔ |  |  | ❌ |  |  |  |  |
+| **Can open any webpage in sidebar** |  |  | ✔  |  |  | ❌ |  |  |  |  |
+| PWA Apps list in sidebar |  |  | ✔ |  |  | ❌ |  |  |  |   |
 | History in sidebar |  |  | ✔ |  |  | ✔ |  |  |  |   |
 | Favorites in sidebar |  |  | ✔ |  |  | ✔ |  |  |  |   |
 | Downloads in sidebar |  |  |  |  |  |  |  |  |  |   |
-| Opening extensions in sidebar | ✔ | ✔ | ✔ |  |  | ❌ |  |  |  |   |
-| PWA Apps list in sidebar |  |  | ✔ |  |  | ❌ |  |  |  |   |
-| Can open PWA app in sidebar |  |  | ✔ |  |  | ❌ |  |  |  |  |
-| Can open any webpage in sidebar |  |  | ✔  |  |  | ❌ |  |  |  |  |
 | Default sidebar apps |  |  | ✔  |  |  |  |  |  |  |  |
 | Number of default sidebar apps |  |  | 8 |  |  |  |  |  |  |  |
 | Default sidebar AI app |  |  | ✔  |  |  |  |  |  |  |  |
