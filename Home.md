@@ -11,8 +11,8 @@ Browser Features Comparision
 |---|---|---|---|---|---|---|---|---|---|---|
 | Sidebar panel | ✔ | ✔ | ✔ | ✔ |  | ✔ |  |  |  |  |
 | Opening extension in sidebar | ✔ | ✔ | ✔ |  |  | ❌ |  |  |  |   |
-|  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |
+| Can open PWA app in sidebar |  |  | ✔ |  |  | ❌ |  |  |  |  |
+| Can open any webpage in sidebar |  |  | ✔  |  |  | ❌ |  |  |  |  |
 
 
 # Extensions support
