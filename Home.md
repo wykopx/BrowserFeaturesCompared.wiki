@@ -9,7 +9,7 @@ Browser Features Comparision
 # Sidebar
 |  | Brave | Chrome | Edge | Firefox | Maxthon | Opera | Safari | Tor| UC | Vivaldi |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Sidebar panel | ✔ | ✔ | ✔ | ✔ |  | ✔ |  |  |  |  |
+| **Sidebar panel feature** | ✔ | ✔ | ✔ | ✔ |  | ✔ |  |  |  |  |
 | Sidebar enabled by default |  |  | ✔ |  |  |  |  |  |  |  |
 | Toolbar button for opening sidebar |  |  | ✔ | ✔ |  |  |  |  |  |  |
 | Can be moved to other side |  |  | ❌ |  |  |  |  |  |  |  |
@@ -32,6 +32,7 @@ Browser Features Comparision
 
 |  | Brave | Chrome | Edge | Firefox | Maxthon | Opera | Safari | Tor| UC | Vivaldi |
 |---|---|---|---|---|---|---|---|---|---|---|
+| **Extensions feature** | ✔ | ✔ | ✔ | ✔ |  | ✔ |  |  |  |   |
 | Extension as pop-up | ✔ | ✔ | ✔ | ✔ |  | ✔ |  |  |  |   |
 | Extension opened in sidebar | ✔ | ✔ | ✔ |  |  | ❌ |  |  |  |   |
 |  |  |  |  |  |  |  |  |  |  |  |
@@ -50,5 +51,9 @@ Browser Features Comparision
 
 |  | Brave | Chrome | Edge | Firefox | Maxthon | Opera | Safari | Tor | UC | Vivaldi |
 |---|---|---|---|---|---|---|---|---|---|---|
+| **PWA feature** |  |  |  |  |  | ❌ |  |  |  |  |
+|  |  |  |  |  |  | ❌ |  |  |  |  |
+|  |  |  |  |  |  | ❌ |  |  |  |  |
+|  |  |  |  |  |  | ❌ |  |  |  |  |
 |  |  |  |  |  |  | ❌ |  |  |  |  |
 
