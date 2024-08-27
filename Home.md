@@ -13,6 +13,10 @@ Browser Features Comparision
 | Can be moved to other side |  |  | ❌ |  |  |  |  |  |  |  |
 | Can be auto-hidden |  |  | ✔ |  |  |  |  |  |  |  |
 | Can be detached to desktop | ❌ | ❌ | ✔ | ❌ | ❌ |  |  |  |  | ❌ |
+| History in sidebar |  |  | ✔ |  |  | ✔ |  |  |  |   |
+| Favorites in sidebar |  |  | ✔ |  |  | ✔ |  |  |  |   |
+| Downloads in sidebar |  |  |  |  |  |  |  |  |  |   |
+| PWA Apps list in sidebar |  |  | ✔ |  |  |  |  |  |  |   |
 | Opening extensions in sidebar | ✔ | ✔ | ✔ |  |  | ❌ |  |  |  |   |
 | Can open PWA app in sidebar |  |  | ✔ |  |  | ❌ |  |  |  |  |
 | Can open any webpage in sidebar |  |  | ✔  |  |  | ❌ |  |  |  |  |
