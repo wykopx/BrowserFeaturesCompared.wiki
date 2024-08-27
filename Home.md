@@ -14,7 +14,7 @@ Browser Features Comparision
 | Toolbar button for opening sidebar |  |  | ✔ | ✔ |  |  |  |  |  |  |
 | Can be moved to other side |  |  | ❌ |  |  |  |  |  |  |  |
 | Can be auto-hidden |  |  | ✔ |  |  |  |  |  |  |  |
-| Can be detached to desktop | ❌ | ❌ | ✔ | ❌ | ❌ |  |  |  |  | ❌ |
+| Can be detached to desktop | ❌ | ❌ | ✔ | ❌ | ❌ | ❌ |  |  |  | ❌ |
 | History in sidebar |  |  | ✔ |  |  | ✔ |  |  |  |   |
 | Favorites in sidebar |  |  | ✔ |  |  | ✔ |  |  |  |   |
 | Downloads in sidebar |  |  |  |  |  |  |  |  |  |   |
@@ -50,11 +50,5 @@ Browser Features Comparision
 
 |  | Brave | Chrome | Edge | Firefox | Maxthon | Opera | Safari | Tor | UC | Vivaldi |
 |---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  |  |  | ❌ |  |  |  |  |  |
-|  |  |  |  |  | ❌ |  |  |  |  |  |
-|  |  |  |  |  | ❌ |  |  |  |  |  |
-|  |  |  |  |  | ❌ |  |  |  |  |  |
-|  |  |  |  |  | ❌ |  |  |  |  |  |
-|  |  |  |  |  | ❌ |  |  |  |  |  |
-|  |  |  |  |  | ❌ |  |  |  |  |  |
-|  |  |  |  |  | ❌ |  |  |  |  |  |
+|  |  |  |  |  |  | ❌ |  |  |  |  |
+
