@@ -9,6 +9,9 @@ Browser Features Comparision
 # Sidebar
 |  | Brave | Chrome | Edge | Firefox | Maxthon | Opera | Safari | Tor| UC | Vivaldi |
 |---|---|---|---|---|---|---|---|---|---|---|
+| Sidebar feature | ✔ | ✔ | ✔ | ✔ |  | ✔ |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |
 
 
