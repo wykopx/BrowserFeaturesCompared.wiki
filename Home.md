@@ -49,7 +49,7 @@ Browser Features Comparision
 |  |  |  |  |  |  |  |  |  |  |  |
 
 
-# PWA support (Progressive Web Applications)
+# PWA support (Progressive Web Apps)
 
 [Reddit: Opera doesn't support PWA's](https://www.reddit.com/r/operabrowser/comments/evvup6/installing_pwas_in_opera/)
 
