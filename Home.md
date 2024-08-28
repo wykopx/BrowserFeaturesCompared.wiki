@@ -18,6 +18,7 @@ Browser Features Comparision
 | **Opening extensions in sidebar** | ✔ | ✔ | ✔ |  |  | ❌ |  |  |  |   |
 | **Can open PWA app in sidebar** |  | ❌ | ✔ |  |  | ❌ |  |  |  |  |
 | **Can open any webpage in sidebar** |  | ❌ | ✔  |  |  | ❌ |  |  |  |  |
+| Unlimited custom web apps |  | ❌ | ✔ |  |  |  |  |  |  |   |
 | PWA Apps list in sidebar |  | ❌ | ✔ |  |  | ❌ |  |  |  |   |
 | History in sidebar |  | ✔ | ✔ |  |  | ✔ |  |  |  |   |
 | Favorites in sidebar |  | ✔ | ✔ |  |  | ✔ |  |  |  |   |
