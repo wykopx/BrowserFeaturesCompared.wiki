@@ -55,7 +55,7 @@ Browser Features Comparision
 
 |  | Brave | Chrome | Edge | Firefox | Maxthon | Opera | Safari | Tor | UC | Vivaldi |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **PWA feature** |  |  |  |  |  | ❌ |  |  |  |  |
+| **PWA feature** |  | ✔ | ✔ |  |  | ❌ |  |  |  |  |
 |  |  |  |  |  |  | ❌ |  |  |  |  |
 |  |  |  |  |  |  | ❌ |  |  |  |  |
 | [Rich installation](https://web.dev/patterns/web-apps/richer-install-ui) with screenshots |  | ✔ | ❌ |  |  | ❌ |  |  |  |  |
