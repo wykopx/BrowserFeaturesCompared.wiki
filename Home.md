@@ -56,6 +56,6 @@ Browser Features Comparision
 | **PWA feature** |  |  |  |  |  | ❌ |  |  |  |  |
 |  |  |  |  |  |  | ❌ |  |  |  |  |
 |  |  |  |  |  |  | ❌ |  |  |  |  |
-|  |  |  |  |  |  | ❌ |  |  |  |  |
+| Rich installation with screenshots |  | ✔ | ❌ |  |  | ❌ |  |  |  |  |
 |  |  |  |  |  |  | ❌ |  |  |  |  |
 
