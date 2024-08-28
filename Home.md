@@ -37,7 +37,7 @@ Browser Features Comparision
 | **Extensions feature** | ✔ | ✔ | ✔ | ✔ |  | ✔ |  |  |  |   |
 | Extension as pop-up | ✔ | ✔ | ✔ | ✔ |  | ✔ |  |  |  |   |
 | Extension opened in sidebar | ✔ | ✔ | ✔ |  |  | ❌ |  |  |  |   |
-| Extension buttom in toolbar |  | ✔ | ✔ |  |  |  |  |  |  |  |
+| Extension button in toolbar |  | ✔ | ✔ |  |  |  |  |  |  |  |
 | Extension menu in main menu |  | ✔ | ✔ |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |
@@ -60,5 +60,5 @@ Browser Features Comparision
 |  |  |  |  |  |  | ❌ |  |  |  |  |
 | [Rich installation](https://web.dev/patterns/web-apps/richer-install-ui) with screenshots |  | ✔ | ❌ |  |  | ❌ |  |  |  |  |
 |  |  |  |  |  |  | ❌ |  |  |  |  |
-| PWA/Apps buttom in toolbar |  | ❌ | ✔ |  |  |  |  |  |  |  |
+| PWA/Apps button in toolbar |  | ❌ | ✔ |  |  |  |  |  |  |  |
 | PWA/Apps menu in main menu |  | ❌ | ✔ |  |  |  |  |  |  |  |
