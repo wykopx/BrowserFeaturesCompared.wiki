@@ -59,3 +59,5 @@ Browser Features Comparision
 | [Rich installation](https://web.dev/patterns/web-apps/richer-install-ui) with screenshots |  | ✔ | ❌ |  |  | ❌ |  |  |  |  |
 |  |  |  |  |  |  | ❌ |  |  |  |  |
 
+| PWA/Apps buttom in toolbar |  | ❌ | ✔ |  |  |  |  |  |  |  |
+| PWA/Apps menu in main menu |  | ❌ | ✔ |  |  |  |  |  |  |  |
