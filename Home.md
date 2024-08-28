@@ -56,6 +56,6 @@ Browser Features Comparision
 | **PWA feature** |  |  |  |  |  | ❌ |  |  |  |  |
 |  |  |  |  |  |  | ❌ |  |  |  |  |
 |  |  |  |  |  |  | ❌ |  |  |  |  |
-| Rich installation with screenshots |  | ✔ | ❌ |  |  | ❌ |  |  |  |  |
+| [Rich installation](https://web.dev/patterns/web-apps/richer-install-ui) with screenshots |  | ✔ | ❌ |  |  | ❌ |  |  |  |  |
 |  |  |  |  |  |  | ❌ |  |  |  |  |
 
