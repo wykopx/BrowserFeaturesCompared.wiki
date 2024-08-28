@@ -13,7 +13,7 @@ Browser Features Comparision
 | Sidebar enabled by default |  | ❌ | ✔ |  |  |  |  |  |  |  |
 | Toolbar button for opening sidebar |  | ❌ | ✔ | ✔ |  |  |  |  |  |  |
 | Can be moved to other side |  | ✔ | ❌ |  |  |  |  |  |  |  |
-| Can be auto-hidden |  |  | ✔ |  |  |  |  |  |  |  |
+| Can be auto-hidden |  | ❌ | ✔ |  |  |  |  |  |  |  |
 | Can be detached to desktop | ❌ | ❌ | ✔ | ❌ | ❌ | ❌ |  |  |  | ❌ |
 | **Opening extensions in sidebar** | ✔ | ✔ | ✔ |  |  | ❌ |  |  |  |   |
 | **Can open PWA app in sidebar** |  | ❌ | ✔ |  |  | ❌ |  |  |  |  |
