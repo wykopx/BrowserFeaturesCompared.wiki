@@ -62,4 +62,4 @@ Browser Features Comparision
 |  |  |  |  |  |  | ❌ |  |  |  |  |
 | PWA/Apps button in toolbar |  | ❌ | ✔ |  |  |  |  |  |  |  |
 | PWA/Apps menu in main menu |  | ❌ | ✔ |  |  |  |  |  |  |  |
-| [https://developer.mozilla.org/en-US/docs/Web/API/Web_Periodic_Background_Synchronization_API](Periodic Background Sync API) |  | ✔ | ✔ | ❌ |  | ✔ | ❌ |  |  |  |
+| [Periodic Background Sync API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Periodic_Background_Synchronization_API) |  | ✔ | ✔ | ❌ |  | ✔ | ❌ |  |  |  |
